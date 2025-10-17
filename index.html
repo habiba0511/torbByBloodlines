@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D- Portfolio Book</title>
+  <!-- BoxIcon -->
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+  <!-- style -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="wrapper">
+    <div class="book">
+      <!-- page startCover & 1 -->
+      <div class="book-page page-right turn" id="turn-1">
+        <!-- page 1 -->
+        <div class="page-front covering">
+          <div class="cover cover-right"></div>
+          <!-- next button -->
+          <span class="nextprev-btn" data-page="turn-1">
+            <i class="bx bx-chevron-right"></i>
+          </span>
+        </div>
+
+        <!-- page 1-->
+        <div class="page-back">
+          <p>“Three families. One secret. And a girl who never belonged to any of them.”</p>
+          <br>
+          <p>“Leora’s life was a lie.
+            Now, every truth she uncovers could destroy the world she loves.”</p>
+          <!-- prev button -->
+          <span class="nextprev-btn back" data-page="turn-1">
+            <i class="bx bx-chevron-left"></i>
+          </span>
+        </div>
+      </div>
+
+      <!-- page 2 & 3 -->
+      <div class="book-page page-right turn" id="turn-2">
+        <!-- page 2-->
+        <div class="page-front familyChoice">
+          <p class="hidepara">“So Whose side are you on?”</p>
+          <div class="buttons">
+            <button class="johnson me-2">Johnson</button>
+            <button class="vladmir me-2">Vladimir</button>
+            <button class="maddox">Maddox</button>
+          </div>
+          <div class="close"></div>
+          <!-- next button -->
+          <span class="nextprev-btn" data-page="turn-2">
+            <i class="bx bx-chevron-right"></i>
+          </span>
+
+        </div>
+        <!-- page 3 -->
+        <div class="page-back">
+          <!-- next button -->
+
+          <p>“In a world torn by blood and loyalty…
+            she was never meant to exist.”</p>
+          <div class="cards">
+            <div class="card">
+              <p>War</p>
+            </div>
+            <div class="card">
+              <p>Love</p>
+            </div>
+            <div class="card">
+              <p>Truth</p>
+            </div>
+          </div>
+          <span class="nextprev-btn back" data-page="turn-2">
+            <i class="bx bx-chevron-left"></i>
+          </span>
+        </div>
+      </div>
+
+      <!-- page 4 & endCover -->
+      <div class="book-page page-right turn" id="turn-3">
+        <!-- page 4-->
+        <div class="page-front">
+          <button class="mb-4">Enter The Story<i class="fa-solid fa-door-closed"></i></button>
+          <button>Meet The Characters <i class="fa-solid fa-right-to-bracket"></i></button>
+          <!-- next button -->
+          <span class="nextprev-btn" data-page="turn-3">
+            <i class="bx bx-chevron-right"></i>
+          </span>
+        </div>
+
+        <!--endCover -->
+        <div class="page-back">
+          <div class="cover cover-left"></div>
+
+          <!-- next button -->
+          <span class="nextprev-btn back" data-page="turn-3">
+            <i class="bx bx-chevron-left"></i>
+          </span>
+
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- script -->
+  <script src="script.js"></script>
+</body>
+
+</html>
